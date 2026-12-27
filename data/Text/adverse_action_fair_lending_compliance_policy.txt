@@ -1,0 +1,25 @@
+DOCUMENT ID: COMP-FL-2026-03
+TITLE: Fair Lending, Adverse Action Notices & Appeal Procedures
+EFFECTIVE DATE: February 15, 2026
+OWNER: Regulatory Compliance & Legal
+VERSION: 3.4
+
+1. EQUAL CREDIT OPPORTUNITY ACT (ECOA / REGULATION B)
+Meridian Bank prohibits discrimination in any aspect of a credit transaction on the basis of race, color, religion, national origin, sex, marital status, age (provided the applicant has the capacity to enter into a binding contract), receipt of public assistance income, or good-faith exercise of rights under the Consumer Credit Protection Act.
+
+2. ADVERSE ACTION NOTICE TIMELINES
+- Completed Applications: Written Adverse Action Notice must be sent within 30 calendar days of receiving a completed application.
+- Counteroffers: If a counteroffer is made (e.g., lower loan amount or higher rate) and the applicant rejects or fails to respond, an Adverse Action Notice must be sent within 90 days of the counteroffer.
+- Incomplete Applications: Notice of Incompleteness specifying missing items must be sent within 30 calendar days, giving the applicant at least 15 days to respond.
+
+3. MANDATORY NOTICE CONTENT
+Every Adverse Action Notice must clearly state:
+- The Bank's name and address.
+- The specific principal reasons for denial (up to 4 primary reason codes, e.g., "Debt-to-income ratio too high," "Insufficient credit history length," "Collateral value insufficient"). Generic statements like "did not meet internal policy" are prohibited.
+- If a credit score was used: the numeric credit score, score range (e.g., 300-850), date created, up to 4 key factors adversely affecting the score, and the name/contact details of the Consumer Reporting Agency (CRA).
+- The applicant's right to request a free copy of their credit report from the CRA within 60 days.
+
+4. RECONSIDERATION & APPEAL WORKFLOW
+- Applicants may submit a written Request for Reconsideration within 30 calendar days of denial if they believe an error occurred (e.g., omitted income, updated tax returns, or corrected bureau error).
+- Reconsideration reviews must be assigned to a Senior Underwriter who was NOT involved in the initial credit decision.
+- Final appeal determination must be communicated in writing within 10 business days of receiving complete supporting documentation.

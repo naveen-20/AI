@@ -1,0 +1,42 @@
+DOCUMENT ID: POL-MTG-2026-04
+TITLE: Residential Mortgage Underwriting Guidelines (Fixed & ARM)
+EFFECTIVE DATE: January 15, 2026
+OWNER: Consumer Credit Risk & Mortgage Lending Division
+VERSION: 4.2
+
+1. PURPOSE & SCOPE
+This policy establishes credit, income, collateral, and reserve requirements for first-lien residential mortgage loans originated by Meridian Commercial & Retail Bank ("the Bank"), including 15-year and 30-year Fixed-Rate Mortgages and 5/6 and 7/6 Adjustable-Rate Mortgages (ARMs).
+
+2. LOAN AMOUNTS & LTV LIMITS
+- Conforming Loan Limit (1-unit primary residence): Up to $806,500 (high-cost areas up to $1,209,750).
+- Jumbo Mortgages: Loans exceeding conforming limits up to $3,000,000.
+- Maximum Loan-to-Value (LTV):
+  * Primary Residence (Purchase, Conforming): 97% LTV for qualified first-time homebuyers; 95% LTV standard.
+  * Primary Residence (Cash-Out Refinance): 80% LTV.
+  * Second Home (Purchase/Rate-and-Term): 90% LTV.
+  * Investment Property (1-unit Purchase): 85% LTV; (2-4 unit Purchase): 75% LTV.
+- Private Mortgage Insurance (PMI): Required on all conventional loans where LTV exceeds 80%. PMI may be requested for cancellation when the unpaid principal balance reaches 80% of the original appraised value, provided no 30-day late payments occurred in the prior 12 months. Automatic termination occurs at 78% LTV.
+
+3. CREDIT SCORE & DEBT-TO-INCOME (DTI)
+- Minimum FICO Score:
+  * Conforming Fixed/ARM: 620 (minimum 680 for LTV > 95%).
+  * Jumbo Mortgages: 700 (minimum 720 for loans > $2,000,000).
+- Maximum Back-End Debt-to-Income (DTI):
+  * Automated Underwriting (DU/LP Approve): Up to 45% standard; up to 50% with strong compensating factors (minimum 6 months reserves and FICO >= 720).
+  * Manual Underwriting: 36% standard; 43% maximum with documented compensating factors.
+  * Front-End Housing Ratio Target: <= 28% (advisory guideline for manual underwrites).
+
+4. INCOME & EMPLOYMENT VERIFICATION
+- W-2 Salaried Borrowers: Most recent 30 days of pay stubs, W-2s for the prior 2 calendar years, and verbal Verification of Employment (VOE) within 10 business days prior to closing.
+- Self-Employed Borrowers (>= 25% ownership): 2 full years of signed federal personal (Form 1040) and business tax returns (1120S, 1065, or Schedule C), plus a year-to-date Profit & Loss statement if more than 90 days have elapsed since the prior tax year-end.
+- Bonus/Commission/Overtime Income: Requires a 2-year history of receipt and verification of likelihood of continuance.
+
+5. CASH RESERVES & ASSETS
+- Primary Residence (1-unit): 2 months PITIA (Principal, Interest, Taxes, Insurance, Association dues) for loans with LTV > 85%; 0 months for standard conforming LTV <= 85% with DU approval.
+- Second Home: 2 months PITIA.
+- Investment Property: 6 months PITIA for the subject property plus 2 months for each additional financed property.
+- Large Deposits: Any single non-payroll deposit exceeding 50% of total monthly qualifying income must be sourced with a paper trail (bank transfer, asset sale, or gift letter).
+
+6. APPRAISAL & COLLATERAL
+- A full interior/exterior appraisal (Form 1004) by a state-certified, AMC-assigned appraiser is required unless eligible for an Automated Underwriting Appraisal Waiver.
+- Properties in FEMA Special Flood Hazard Areas (Zones A or V) require mandatory flood insurance coverage prior to funding.

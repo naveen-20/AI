@@ -1,0 +1,31 @@
+DOCUMENT ID: POL-SMB-2026-07
+TITLE: Commercial Term Loans & SBA 7(a) Lending Standards
+EFFECTIVE DATE: January 10, 2026
+OWNER: Business Banking & Commercial Credit Committee
+VERSION: 5.1
+
+1. ELIGIBLE BORROWERS & USE OF PROCEEDS
+- For-profit small businesses operating in the United States meeting SBA size standards.
+- Ineligible Industries: Speculative real estate investment, passive holding companies (unless eligible EPC/OC structure), illegal businesses, multi-level marketing, and lending/financial institutions.
+- Permitted Uses: Working capital, equipment purchases, commercial real estate acquisition/renovation, business acquisition, and eligible debt refinancing.
+
+2. LOAN PROGRAMS & LIMITS
+- Standard Commercial Term Loan: $25,000 to $500,000; terms up to 7 years (equipment) or 10 years (general expansion).
+- SBA 7(a) Standard Loan: Up to $5,000,000.
+  * Maximum Maturity: 10 years for working capital/equipment; up to 25 years for commercial real estate.
+  * SBA Guaranty: 85% for loans <= $150,000; 75% for loans > $150,000.
+- SBA Express Line of Credit: Up to $500,000 with 50% SBA guaranty and expedited 36-hour credit decisioning.
+
+3. FINANCIAL COVENANTS & UNDERWRITING METRICS
+- Debt Service Coverage Ratio (DSCR):
+  * Global DSCR must be >= 1.25x for standard commercial loans.
+  * SBA 7(a) minimum DSCR: 1.15x based on historical cash flow (or verified Year 1/Year 2 projections for startups/acquisitions).
+- Time in Business: Minimum 24 months for standard unsecured/term commercial loans. Startups (< 24 months) are eligible only under SBA 7(a) with strong industry management experience and minimum 20% equity injection.
+- Personal Guaranty: Unlimited personal guaranty required from any individual holding >= 20% direct or indirect ownership interest in the borrowing entity.
+- Credit Score Requirements: Minimum FICO SBSS score of 155 for SBA 7(a) Small Loans (<= $500,000) and personal FICO >= 660 for all guarantors.
+
+4. REQUIRED DOCUMENTATION PACKAGE
+- 3 years of business federal tax returns and personal tax returns for all >= 20% owners.
+- Year-to-date Balance Sheet and Profit & Loss Statement (dated within 60 days).
+- Current Business Debt Schedule (lender, original amount, balance, payment, maturity).
+- SBA Form 1919 (Borrower Information Form) and SBA Form 413 (Personal Financial Statement).

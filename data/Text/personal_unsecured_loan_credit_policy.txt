@@ -1,0 +1,33 @@
+DOCUMENT ID: POL-PL-2026-01
+TITLE: Unsecured Personal Loan Eligibility & Credit Criteria
+EFFECTIVE DATE: February 1, 2026
+OWNER: Retail Unsecured Lending Team
+VERSION: 3.0
+
+1. PRODUCT OVERVIEW
+Meridian Bank offers fixed-rate, unsecured personal installment loans for debt consolidation, home improvement, medical expenses, and major life events. Funds may NOT be used for post-secondary education tuition, gambling, speculative cryptocurrency trading, or illegal activities.
+
+2. LOAN TERMS & LIMITS
+- Minimum Loan Amount: $2,500
+- Maximum Loan Amount: $50,000 ($35,000 maximum for debt consolidation loans with Direct-to-Creditor payoff waived).
+- Repayment Terms: 24, 36, 48, or 60 months. (72-month term available only for loan amounts >= $25,000 and Tier 1 credit.)
+- Interest Rate Type: Fixed APR throughout the life of the loan.
+
+3. BORROWER ELIGIBILITY
+- Age & Residency: At least 18 years old (19 in AL/NE; 21 in MS) and a U.S. citizen or permanent resident with a valid SSN.
+- Minimum Gross Annual Income: $25,000 (verifiable).
+- Credit Tier Matrix:
+  * Tier 1 (Prime Plus): FICO >= 740, max DTI 40%, zero 30+ day delinquencies in last 24 months.
+  * Tier 2 (Prime): FICO 680 - 739, max DTI 42%, max 1 isolated 30-day delinquency older than 12 months.
+  * Tier 3 (Near-Prime): FICO 640 - 679, max DTI 38%, loan cap $15,000, max term 36 months.
+- Minimum Credit History: 24 months of open revolving or installment trade lines on bureau report.
+- Bankruptcy & Charge-Offs: No active bankruptcy. Chapter 7 must be discharged at least 4 years prior; Chapter 13 must be discharged at least 2 years prior. No unresolved collections > $500 (medical collections excluded from hard-decline rule).
+
+4. RELATIONSHIP & AUTOPAY DISCOUNTS
+- AutoPay Discount: 0.25% APR reduction when enrolled in automatic monthly ACH payments from any checking account.
+- Meridian Checking Relationship Discount: Additional 0.25% APR reduction for borrowers holding an active Meridian Premier Checking account with >= $1,000 monthly direct deposit (maximum combined discount: 0.50%).
+
+5. DOCUMENTATION & DISBURSEMENT
+- Instant Verification: Approved Tier 1/2 applicants under $20,000 may qualify via Plaid/API bank-statement income verification.
+- Standard Verification: Two most recent pay stubs and government-issued photo ID.
+- Funding Timeline: ACH disbursement typically occurs within 1 business day of e-signature completion for verified accounts; 2-3 business days for external bank accounts.

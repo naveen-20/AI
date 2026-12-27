@@ -1,0 +1,33 @@
+DOCUMENT ID: POL-AUTO-2026-02
+TITLE: Consumer Auto Loan & Refinance Guidelines
+EFFECTIVE DATE: March 1, 2026
+OWNER: Secured Consumer Assets Division
+VERSION: 2.8
+
+1. ELIGIBLE VEHICLES
+- New Vehicles: Current or prior model year with fewer than 5,000 miles and never previously titled.
+- Used Vehicles: Up to 8 model years old with fewer than 100,000 miles at origination.
+- Ineligible Vehicles: Salvage/rebuilt titles, commercial fleet vehicles, grey-market imports, motorcycles, RVs, and vehicles used primarily for commercial rideshare/delivery (unless under Written Commercial Auto Policy).
+
+2. LOAN AMOUNTS, TERMS & LTV
+- Minimum Loan Amount: $5,000
+- Maximum Loan Amount: $100,000 ($125,000 for Private Banking clients).
+- Maximum Repayment Terms:
+  * New Vehicles: Up to 84 months (72 months max if FICO < 680).
+  * Used Vehicles (0-4 years old): Up to 72 months.
+  * Used Vehicles (5-8 years old): Up to 60 months.
+- Maximum LTV (including tax, title, license, and GAP/warranty add-ons):
+  * FICO >= 720: 125% LTV (new), 120% LTV (used).
+  * FICO 660 - 719: 115% LTV (new), 110% LTV (used).
+  * FICO 620 - 659: 100% LTV (new and used).
+- Valuation Source: MSRP invoice for new vehicles; NADA/J.D. Power Clean Retail value for used vehicles.
+
+3. REFINANCE REQUIREMENTS
+- Existing auto loan must have at least 6 months of seasoning (on-time payment history) before refinancing, unless refinancing directly out of a dealer captive promo rate within 90 days of purchase.
+- Minimum remaining balance: $7,500.
+- Remaining term on the vehicle age cannot violate maximum model-year restrictions at maturity (vehicle age + loan term <= 12 years).
+
+4. INSURANCE & LIEN PERFECTION
+- Comprehensive and collision coverage required with maximum deductibles of $1,000 each.
+- Meridian Bank must be listed as Loss Payee / Lienholder on the insurance binder prior to funding.
+- GAP Insurance: Strongly recommended when LTV > 100%. Offered at a flat $495 dealer-free rate through the Bank (cancelable within 60 days for full refund).

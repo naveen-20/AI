@@ -1,0 +1,35 @@
+DOCUMENT ID: SCH-FEE-2026-Q1
+TITLE: Consumer & Commercial Lending Fee & Prepayment Schedule
+EFFECTIVE DATE: January 1, 2026
+OWNER: Pricing & Product Operations
+VERSION: 6.0
+
+1. RESIDENTIAL MORTGAGES
+- Origination Fee: 0% to 1.00% of loan amount (waived for Meridian Premier Relationship clients on loans >= $400,000).
+- Appraisal Fee: $550 - $850 (pass-through fee, varies by property size and location).
+- Credit Report Fee: $65 (single applicant) / $110 (joint applicants).
+- Rate Lock Fee: Free for 30, 45, or 60-day locks. Lock extension fee: 0.125% of loan amount per 15-day extension.
+- Late Payment Fee: 5% of overdue principal and interest payment after a 15-day grace period.
+- Prepayment Penalty: $0 (No prepayment penalties on any consumer residential mortgage).
+
+2. PERSONAL UNSECURED LOANS
+- Origination Fee: 0% (Tier 1); 1.00% - 3.00% (Tier 2); 3.00% - 5.00% (Tier 3), deducted from loan proceeds at disbursement.
+- Late Payment Fee: Greater of $15 or 5% of the overdue installment after a 10-day grace period.
+- Returned Payment (NSF) Fee: $25 per occurrence.
+- Prepayment Penalty: $0 (Full or partial early payoff permitted at any time without penalty).
+
+3. AUTO LOANS
+- Origination/Application Fee: $0.
+- Title/Lien Recording Fee: Actual state DMV fee passed through at cost (typically $15 - $150).
+- Late Payment Fee: 5% of overdue monthly payment after a 10-day grace period (capped at $35 where required by state law).
+- Prepayment Penalty: $0.
+
+4. SMALL BUSINESS & SBA 7(a) LOANS
+- Packaging Fee: $0 for standard SBA 7(a) loans <= $500,000.
+- SBA Guaranty Fee: Calculated per current SBA FY2026 fee schedule on the guaranteed portion of the loan (typically 0% on loans <= $1,000,000 for qualified maturities, sliding scale up to 3.5% + 0.25% on portions > $1,000,000).
+- Prepayment Penalty (SBA 7(a) with maturity >= 15 years): Applies ONLY if voluntary prepayment exceeds 25% of the outstanding balance during the first 3 years:
+  * Year 1: 5% of prepayment amount
+  * Year 2: 3% of prepayment amount
+  * Year 3: 1% of prepayment amount
+  * Year 4+: 0%
+- Commercial Term Loan Late Fee: 5% of overdue payment after a 10-day grace period.

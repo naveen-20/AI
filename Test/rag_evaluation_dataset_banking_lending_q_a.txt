@@ -1,0 +1,74 @@
+TITLE: Banking Lending RAG Evaluation Set (12 Grounded Q&A Pairs)
+USAGE: Test exact fact retrieval, multi-condition filtering, cross-document synthesis, and refusal/abstention.
+
+---
+Q1 (Direct Lookup - Mortgage LTV & PMI):
+Question: When can a borrower request to cancel PMI on a conventional mortgage, and when does it automatically terminate?
+Expected Answer: A borrower may request PMI cancellation when the unpaid principal balance reaches 80% of the original appraised value, provided there were no 30-day late payments in the prior 12 months. Automatic termination occurs at 78% LTV.
+Source: 01_residential_mortgage_underwriting_policy.txt (Section 2)
+
+---
+Q2 (Numeric Rule - Jumbo Credit Score):
+Question: What is the minimum FICO score required for a $2.5 million jumbo mortgage?
+Expected Answer: 720. Standard jumbo loans require 700, but loans exceeding $2,000,000 require a minimum FICO score of 720.
+Source: 01_residential_mortgage_underwriting_policy.txt (Section 3)
+
+---
+Q3 (Multi-Condition - Personal Loan Eligibility):
+Question: Can a borrower with a 660 FICO score get a $25,000 personal loan for 48 months?
+Expected Answer: No. A 660 FICO falls into Tier 3 (Near-Prime, FICO 640-679), which has a maximum loan cap of $15,000 and a maximum term of 36 months.
+Source: 02_personal_unsecured_loan_policy.txt (Section 3)
+
+---
+Q4 (Discount Calculation - Personal Loan):
+Question: What is the maximum combined APR discount available on a personal loan and how do you qualify?
+Expected Answer: 0.50% total APR reduction: 0.25% for enrolling in automatic monthly ACH AutoPay, plus an additional 0.25% for holding an active Meridian Premier Checking account with at least $1,000 in monthly direct deposits.
+Source: 02_personal_unsecured_loan_policy.txt (Section 4)
+
+---
+Q5 (Policy Exclusion - Auto Loan):
+Question: Can I use a standard consumer auto loan to finance a 6-year-old vehicle with 95,000 miles that I plan to drive full-time for Uber?
+Expected Answer: No. While the vehicle meets the age (up to 8 years) and mileage (under 100,000 miles) limits, vehicles used primarily for commercial rideshare or delivery are ineligible unless financed under a Written Commercial Auto Policy.
+Source: 03_auto_financing_guidelines.txt (Section 1)
+
+---
+Q6 (Threshold - Small Business Personal Guaranty):
+Question: Who is required to provide an unlimited personal guaranty on an SBA 7(a) loan?
+Expected Answer: Any individual holding 20% or more direct or indirect ownership interest in the borrowing entity.
+Source: 04_small_business_sba_lending_policy.txt (Section 3)
+
+---
+Q7 (Comparison - DSCR):
+Question: How does the minimum DSCR requirement differ between a standard commercial term loan and an SBA 7(a) loan?
+Expected Answer: A standard commercial term loan requires a Global DSCR of at least 1.25x, whereas an SBA 7(a) loan requires a minimum DSCR of 1.15x.
+Source: 04_small_business_sba_lending_policy.txt (Section 3)
+
+---
+Q8 (Fee & Prepayment Synthesis - Cross-Document):
+Question: Which loan types charge a prepayment penalty if paid off early, and what are the exact penalty percentages?
+Expected Answer: Consumer residential mortgages, personal unsecured loans, and auto loans all have a $0 prepayment penalty. Only SBA 7(a) loans with a maturity of 15 years or longer charge a prepayment penalty, and only if voluntary prepayment exceeds 25% of the outstanding balance during the first 3 years: 5% in Year 1, 3% in Year 2, 1% in Year 3, and 0% from Year 4 onward.
+Source: 05_fees_rates_prepayment_schedule.txt (Sections 1-4)
+
+---
+Q9 (Grace Period Comparison):
+Question: Compare the late payment grace periods for a residential mortgage versus a personal loan and auto loan.
+Expected Answer: Residential mortgages have a 15-day grace period, while personal unsecured loans, auto loans, and commercial term loans have a 10-day grace period.
+Source: 05_fees_rates_prepayment_schedule.txt (Sections 1-4)
+
+---
+Q10 (Compliance Timeline):
+Question: How many days does the Bank have to send a written Adverse Action Notice after receiving a completed application, and how long does the applicant have to request reconsideration?
+Expected Answer: The Bank must send the Adverse Action Notice within 30 calendar days of receiving a completed application. The applicant has 30 calendar days from denial to submit a written Request for Reconsideration.
+Source: 06_adverse_action_fair_lending_policy.txt (Sections 2 & 4)
+
+---
+Q11 (Governance Check):
+Question: Who is allowed to review a borrower's Request for Reconsideration after a loan denial?
+Expected Answer: A Senior Underwriter who was not involved in the initial credit decision, with the final appeal determination communicated in writing within 10 business days of receiving complete supporting documentation.
+Source: 06_adverse_action_fair_lending_policy.txt (Section 4)
+
+---
+Q12 (Out-of-Scope / Abstention Test):
+Question: What is the current daily interest rate Meridian Bank offers on a 30-year fixed mortgage?
+Expected Answer: The provided documents do not contain current daily interest rates; they only specify underwriting policies, LTV/DTI thresholds, and fee schedules. (Your RAG should abstain rather than hallucinating a rate.)
+Source: N/A (Abstention test)
