@@ -13,6 +13,6 @@ class VectorStore:
         self.retriever = vector_store.as_retriever(search_kwargs={"k":3})
         return self.retriever
 
-    def retrieve(self, query:str):
+    def retrieve(self, query:str) -> List[Document]:
         context = self.retriever.invoke(query)
         return context
