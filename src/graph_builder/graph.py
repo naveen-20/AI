@@ -1,10 +1,10 @@
 from langgraph.graph import StateGraph, START, END
-from state.rag_state import State
-from nodes.Node import Node
+from src.state.rag_state import State
+from src.nodes.Node import Node
 
 class GraphBuilder:
-    def __init__(self):
-        self.Nodes = Node()
+    def __init__(self, llm, retriever):
+        self.Nodes = Node(llm=llm, retriever=retriever)
         self.graph = None
 
     def build(self):
