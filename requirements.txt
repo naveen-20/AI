@@ -9,3 +9,4 @@ sentence-transformers
 pypdf
 python-dotenv
 langchain-huggingface
+streamlit>=1.69.0
