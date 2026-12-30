@@ -23,13 +23,17 @@ def main():
     graph = graph_builder.build()
 
     # Example question to run through the graph
-    question = "When can a borrower request to cancel PMI on a conventional mortgage, and when does it automatically terminate?"
+    question = "How many days does the Bank have to send a written Adverse Action Notice after receiving a completed application, and how long does the applicant have to request reconsideration?"
     response = graph_builder.run(question=question)
     
-    print("Response:", response)
+    print("Response:", response.get("answer", "No answer generated."))
         
 
 if __name__ == "__main__":
     main()
+
+
+
+
 
     

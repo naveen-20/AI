@@ -13,8 +13,8 @@ class Node:
 
     def generate_answer(self, state:State) -> State:
         context = "\n\n".join([doc.page_content for doc in state.context ])
-        prompt = """You are a question answer bot for a banking aplication. Only use the context provided to answer the user question.
-        Do not put any knowledge from your side.Only refer the context to answer user question. if you don't know the answer or confused say you don't know.
+        prompt = f"""You are a question answer bot for a banking aplication. Use the context provided to answer the user question.
+        .if context not sufficient to answer or confused say you don't know.
          
         User_question - {state.question}
         Context = {context} """

@@ -10,7 +10,7 @@ class VectorStore:
 
     def create_retriever(self, document: List[Document]):
         vector_store = FAISS.from_documents(document, embedding=self.embedding_model)
-        self.retriever = vector_store.as_retriever(search_kwargs={"k":3})
+        self.retriever = vector_store.as_retriever(search_kwargs={"k":10})
         return self.retriever
 
     def retrieve(self, query:str) -> List[Document]:
